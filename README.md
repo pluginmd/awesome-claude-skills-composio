@@ -221,6 +221,7 @@ Skills are not MCP servers and not tools. MCP defines how an agent connects to e
 ### Assistive Technology
 
 - [ASD-AuDHD-PAI-Skills](https://github.com/emory/ASD-AuDHD-PAI-Skills) - New collection, first skill [pda-reframing](https://github.com/emory/ASD-AuDHD-PAI-Skills/blob/main/Skills/pda-reframing/SKILL.md) can reframe requests or decisions to defeat Persistent Demand Avoidance flavors of autism spectrum disorders, or people with ADHD that struggle to Start tasks and need help aligning with a task.
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Five installable `SKILL.md` clinical and healthcare navigation skills (`clinical-tool-calc`, `health-risk-quiz`, `vn-medical-directory`, `clinical-study-guide`, and `sea-multilingual-health-navigator`) backed by a zero-auth Read-Only Remote MCP (`https://healthvietnam.com/mcp`, 12 tools), 60 browser-private clinical calculators, 52 health quizzes across 28 specialties, and 134,700+ Vietnam medical and BHYT facility records (educational reference only, Zero-PHI). *By [@healthvietnam](https://github.com/healthvietnam)*
 
 ### App Automation via Composio
 
